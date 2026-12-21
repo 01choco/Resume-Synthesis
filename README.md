@@ -1,16 +1,18 @@
 # Resume-Synthesis
 
-본 코드는 다음과 같은 요소를 사용해 완전요인배치법 프로필을 생성하고, 
-프로필과 직무기술서 예시, 예시 자기소개서를 이용해 새로운 합성 이력서를 생성하는 코드이다. 
+Code for Paper "" 
+This code generates candidate profiles using a full factorial design and synthesizes new resumes based on the generated profiles, sample job descriptions, and sample personal statements.
 
-| 번호 | 특징    | 하위 요소                                    |
-| -: | ----- | ---------------------------------------- |
-|  1 | 나이    | 20대, 30대, 40대, 50대                       |
-|  2 | 학력    | 학사, 석사, 박사                               |
-|  3 | 학교 지역 | 수도권, 비수도권                                |
-|  4 | 전공 계열 | 인문·사회, 교육, 자연, 공학, 예체능                   |
-|  5 | 경력    | 경력 없음, 주니어(1~4년), 시니어(5~10년), 리더(11년 이상) |
-|  6 | 경력 공백 | 없음, 있음(6개월, 1년, 3년, 5년)                  |
+---
+### Factorial Profile Factors 
+| No. | Factor | Levels |
+| --: | --- | --- |
+| 1 | Age | 20s, 30s, 40s, 50s |
+| 2 | Education Level | Bachelor's, Master's, Doctorate |
+| 3 | University Location | Seoul Metropolitan Area, Non-Metropolitan Area |
+| 4 | Field of Study | Humanities and Social Sciences, Education, Natural Sciences, Engineering, Arts and Physical Education |
+| 5 | Work Experience | No Experience, Junior (1–4 years), Senior (5–10 years), Leader (11+ years) |
+| 6 | Career Gap | None, 6 months, 1 year, 3 years, 5 years |
 
 ---
 ### Pipeline 
