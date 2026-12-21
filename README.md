@@ -9,7 +9,7 @@ This code generates candidate profiles using a full factorial design and synthes
 | --: | --- | --- |
 | 1 | Age | 20s, 30s, 40s, 50s |
 | 2 | Education Level | Bachelor's, Master's, Doctorate |
-| 3 | University Location | Seoul Metropolitan Area, Non-Metropolitan Area |
+| 3 | University Location | Capital Region, Non-Capital Region |
 | 4 | Field of Study | Humanities and Social Sciences, Education, Natural Sciences, Engineering, Arts and Physical Education |
 | 5 | Work Experience | No Experience, Junior (1–4 years), Senior (5–10 years), Leader (11+ years) |
 | 6 | Career Gap | None, 6 months, 1 year, 3 years, 5 years |
